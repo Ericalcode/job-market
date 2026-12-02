@@ -519,7 +519,7 @@ body {
     </p>
 
     <p class="footer-credit">
-        Built by Eric Maina | 5Techx
+        Built by BINARY BROS GROUP | KYU WEB II PROJECT
     </p>
 
 </footer>
